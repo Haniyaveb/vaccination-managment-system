@@ -1,0 +1,275 @@
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    left:0;
+    top:0;
+    background:#0d6efd;
+    color:white;
+    padding-top:20px;
+}
+
+.sidebar .hospital-name{
+    text-align:center;
+    padding:20px;
+    border-bottom:1px solid rgba(255,255,255,.2);
+}
+
+.sidebar .hospital-name h5{
+    margin:0;
+    font-weight:700;
+    font-size:18px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:14px 25px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,.15);
+    padding-left:30px;
+}
+
+/* Main Content */
+
+.main-content{
+    margin-left:260px;
+    padding:30px;
+}
+
+.top-header{
+    margin-bottom:30px;
+}
+
+.top-header h2{
+    font-weight:700;
+}
+
+.top-header p{
+    margin:0;
+}
+
+/* Dashboard Cards */
+
+.card-box{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card-box:hover{
+    transform:translateY(-5px);
+}
+
+.card-box h2{
+    font-weight:700;
+    font-size:35px;
+}
+
+.card-box p{
+    margin-bottom:0;
+    font-size:15px;
+}
+
+/* Colored Cards */
+
+.total-card{
+    background:#0d6efd;
+    color:white;
+}
+
+.pending-card{
+    background:#ffc107;
+    color:#212529;
+}
+
+.completed-card{
+    background:#198754;
+    color:white;
+}
+
+.today-card{
+    background:#e83e8c;
+    color:white;
+}
+
+/* Modal */
+
+.modal-content{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.modal-header{
+    background:#0d6efd;
+    color:white;
+}
+
+.modal-header .btn-close{
+    filter:brightness(0) invert(1);
+}
+
+/* Profile Card */
+
+.profile-avatar{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#0d6efd;
+    color:white;
+    font-size:40px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 5px 15px rgba(13,110,253,.3);
+}
+
+.profile-info{
+    background:#f8f9fa;
+    border-radius:15px;
+    padding:15px;
+    margin-top:20px;
+}
+
+
+/* ===== PROFILE MODAL ===== */
+
+.profile-modal{
+    border:none;
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.profile-modal .modal-header{
+    background:#0d6efd;
+    color:white;
+    border:none;
+}
+
+.profile-avatar{
+    width:95px;
+    height:95px;
+    background:#0d6efd;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:45px;
+    margin:auto;
+    box-shadow:0 10px 25px rgba(13,110,253,.25);
+}
+
+.profile-info{
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:20px;
+}
+
+.info-item{
+    padding:12px 0;
+    border-bottom:1px solid #e9ecef;
+}
+
+.info-item:last-child{
+    border-bottom:none;
+}
+
+.info-item strong{
+    display:block;
+    color:#0d6efd;
+    margin-bottom:5px;
+}
+
+.info-item p{
+    margin:0;
+    color:#6c757d;
+}
+
+.modal-dialog{
+    max-width:700px;
+}
+
+.modal-content{
+    max-height:90vh;
+}
+
+.modal-body{
+    max-height:70vh;
+    overflow-y:auto;
+}
+
+.modal-footer{
+    border-top:1px solid #eee;
+    background:#fff;
+}
+
+
+.info-item{
+    padding:12px 0;
+    border-bottom:1px solid #dee2e6;
+}
+
+.info-item:last-child{
+    border-bottom:none;
+}
+
+.info-item strong{
+    display:block;
+    color:#0d6efd;
+    margin-bottom:4px;
+}
+
+.info-item p{
+    margin:0;
+    color:#6c757d;
+    word-break:break-word;
+}
+
+/* Buttons */
+
+.btn{
+    border-radius:10px;
+    font-weight:500;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    .main-content{
+        margin-left:0;
+        padding:20px;
+    }
+
+}
+.form-control,
+.form-select,
+textarea{
+    border-radius:10px;
+}
+
+.card-header{
+    border-radius:15px 15px 0 0 !important;
+}
